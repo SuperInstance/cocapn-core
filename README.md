@@ -173,7 +173,7 @@ Same deadband. Same heading. Different languages see it differently.
 
 ```toml
 [dependencies]
-cocapn-core = "0.1"
+cocapn-core = "0.1.0"
 ```
 
 Optional features:
@@ -194,6 +194,12 @@ cocapn-core = { version = "0.1", features = ["tokio"] }  # async
 Every layer in CoCapn works without the layers above it. The ESP32 holds the heading even when the cloud is unreachable. The Pi navigates even when the GPU is rebooting. The system degrades gracefully, never catastrophically.
 
 AI enhances. It does not replace.
+
+## Changelog
+
+### 0.1.0
+
+- Initial crates.io release of `cocapn-core` 0.1.0.
 
 ## License
 
